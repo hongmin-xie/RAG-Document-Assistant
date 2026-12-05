@@ -1,0 +1,9 @@
+pypdf
+langchain-core
+langchain-text-splitters
+langchain-huggingface
+langchain-chroma
+sentence-transformers
+chromadb>=1.0,<2
+ollama
+streamlit

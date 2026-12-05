@@ -1,0 +1,24 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+
+# Variables sensibles
+.env
+.env.*
+!.env.example
+
+# Données sources et traitées
+data/raw/
+data/processed/
+*.pdf
+
+# Base vectorielle locale
+chroma_db/
+
+# Notebooks de développement
+notebooks/
+.ipynb_checkpoints/
+
+# Fichiers système
+.DS_Store
